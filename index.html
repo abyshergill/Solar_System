@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Solar System 3D</title>
+<link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hdr">
+  <h1>&#9728;&#65039; Solar System Explorer 3D</h1>
+  <p>Click any object for facts &bull; Scroll to zoom &bull; Drag to pan</p>
+</div>
+<div id="sidebar"></div>
+<div id="tip"></div>
+<div id="panel">
+  <button id="pcls">&#10005;</button>
+  <div class="pirow">
+    <canvas id="pic" width="60" height="60"></canvas>
+    <div><div id="pname"></div><div id="psub"></div></div>
+  </div>
+  <div class="pdiv"></div>
+  <div id="facts"></div>
+</div>
+<div id="ctrls">
+  <button class="cb" id="pbtn">&#9646;&#9646; Pause</button>
+  <div class="sep"></div>
+  <span class="cl">Speed</span>
+  <input type="range" class="csl" id="spd" min="0.1" max="8" step="0.1" value="1">
+  <div class="sep"></div>
+  <span class="cl">Size</span>
+  <div class="szrow">
+    <button class="szbtn" id="szm">&#8722;</button>
+    <span id="szlbl">100%</span>
+    <button class="szbtn" id="szp">+</button>
+  </div>
+  <div class="sep"></div>
+  <span class="cl">3D Tilt</span>
+  <input type="range" class="csl" id="tiltsl" min="0.12" max="1" step="0.04" value="0.42">
+  <div class="sep"></div>
+  <button class="cb" id="orbtn">Orbits: Dash</button>
+  <div class="sep"></div>
+  <span id="zi">100%</span>
+  <button class="cb" id="rbtn">&#8635; Reset</button>
+</div>
+<script src="./js/script.js"></script>
+</body>
+</html>
