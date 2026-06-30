@@ -2,6 +2,8 @@
 
 An interactive solar system web application built with HTML, CSS, and JavaScript. It shows animated planetary motion, natural satellites, clickable object facts, 3D-style depth effects, orbit paths, motion trails, zoom and pan controls, and adjustable system scaling.
 
+
+![](./assests/main.jpg)
 ## Features
 
 * Animated Sun, planets, and natural satellites
