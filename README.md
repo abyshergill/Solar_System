@@ -4,6 +4,8 @@ An interactive solar system web application built with HTML, CSS, and JavaScript
 
 
 ![](./assests/main.jpg)
+
+## live Demo at : [Click Here: Solar System](https://abyshergill.github.io/Solar_System/)
 ## Features
 
 * Animated Sun, planets, and natural satellites
@@ -18,6 +20,7 @@ An interactive solar system web application built with HTML, CSS, and JavaScript
 * Sidebar quick access for all major planets
 * Speed control and pause/resume option
 * Mobile-friendly touch support
+
 
 ## Included Celestial Objects
 
